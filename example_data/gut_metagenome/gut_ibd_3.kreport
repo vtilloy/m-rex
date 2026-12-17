@@ -1,0 +1,99 @@
+ 11.48	515462	515462	U	0	unclassified
+ 88.52	3972739	0	R	1	root
+ 88.43	3968845	0	R1	131567	  cellular organisms
+ 78.89	3540837	0	D	2	    Bacteria
+ 35.88	1610427	115839	P	1224	      Pseudomonadota
+ 33.30	1494588	44526	C	1236	        Gammaproteobacteria
+ 32.31	1450062	89914	O	91347	          Enterobacterales
+ 30.30	1360148	37847	F	543	            Enterobacteriaceae
+ 20.38	914817	77424	G	561	              Escherichia
+ 18.66	837393	837393	S	562	                Escherichia coli
+  9.08	407484	30015	G	570	              Klebsiella
+  8.41	377469	377469	S	573	                Klebsiella pneumoniae
+ 23.68	1062763	73971	P	1239	      Bacillota
+ 12.01	539091	34498	C	91061	        Bacilli
+ 11.24	504593	45102	O	186826	          Lactobacillales
+ 10.24	459491	46423	F	81852	            Enterococcaceae
+  9.20	413068	19030	G	1350	              Enterococcus
+  8.78	394038	394038	S	1351	                Enterococcus faecalis
+  7.03	315696	15253	C	186801	        Clostridia
+  6.69	300443	17239	O	186802	          Eubacteriales
+  3.58	160455	4504	F	186804	            Peptostreptococcaceae
+  3.47	155951	13088	G	1870884	              Clostridioides
+  3.18	142863	142863	S	1496	                Clostridioides difficile
+  1.35	60375	6231	F	216572	            Oscillospiraceae
+  1.21	54144	2159	G	216851	              Faecalibacterium
+  1.16	51985	51985	S	853	                Faecalibacterium prausnitzii
+  0.84	37826	2408	F	186803	            Lachnospiraceae
+  0.40	17907	1901	G	841	              Roseburia
+  0.36	16006	16006	S	166486	                Roseburia intestinalis
+  0.39	17511	1139	G	2569	              Agathobacter
+  0.36	16372	16372	S	39491	                Agathobacter rectalis
+  0.55	24548	1683	F	541000	            Ruminococcaceae
+  0.51	22865	1588	G	1263	              Ruminococcus
+  0.47	21277	21277	S	40518	                Ruminococcus bromii
+  2.99	134005	10975	C	909932	        Negativicutes
+  2.74	123030	11118	O	909929	          Selenomonadales
+  2.49	111912	7764	F	31977	            Veillonellaceae
+  2.32	104148	5453	G	29465	              Veillonella
+  2.20	98695	98695	S	29466	                Veillonella parvula
+ 13.60	610464	22156	P	976	      Bacteroidota
+ 13.11	588308	51961	C	200643	        Bacteroidia
+ 11.95	536347	24036	O	171549	          Bacteroidales
+ 10.33	463787	11076	F	815	            Bacteroidaceae
+  7.49	336083	15698	G	816	              Bacteroides
+  4.76	213500	213500	S	817	                Bacteroides fragilis
+  2.38	106885	106885	S	818	                Bacteroides thetaiotaomicron
+  2.60	116628	6442	G	909656	              Phocaeicola
+  2.46	110186	110186	S	821	                Phocaeicola vulgatus
+  1.08	48524	1347	F	171552	            Prevotellaceae
+  1.05	47177	2795	G	838	              Prevotella
+  0.99	44382	44382	S	165179	                Prevotella copri
+  4.27	191532	10562	P	32066	      Fusobacteriota
+  4.03	180970	5538	C	203490	        Fusobacteriia
+  3.91	175432	7794	O	203491	          Fusobacteriales
+  3.74	167638	10102	F	203492	            Fusobacteriaceae
+  3.51	157536	15083	G	848	              Fusobacterium
+  3.17	142453	142453	S	851	                Fusobacterium nucleatum
+  0.99	44340	3430	P	201174	      Actinomycetota
+  0.91	40910	2809	C	1760	        Actinomycetes
+  0.85	38101	3237	O	85004	          Bifidobacteriales
+  0.78	34864	1109	F	31953	            Bifidobacteriaceae
+  0.75	33755	3552	G	1678	              Bifidobacterium
+  0.54	24175	24175	S	216816	                Bifidobacterium longum
+  0.13	6028	6028	S	1680	                Bifidobacterium adolescentis
+  0.47	21311	1180	P	74201	      Verrucomicrobiota
+  0.45	20131	1588	C	203494	        Verrucomicrobiia
+  0.41	18543	1471	O	48461	          Verrucomicrobiales
+  0.38	17072	442	F	1647988	            Akkermansiaceae
+  0.37	16630	1459	G	239934	              Akkermansia
+  0.34	15171	15171	S	239935	                Akkermansia muciniphila
+  9.10	408546	0	D	2759	    Eukaryota
+  6.29	282334	17652	K	33208	      Metazoa
+  5.90	264682	11526	P	7711	        Chordata
+  5.64	253156	12731	C	40674	          Mammalia
+  5.36	240425	21889	O	9443	            Primates
+  4.87	218536	16272	F	9604	              Hominidae
+  4.51	202264	16220	G	9605	                Homo
+  4.15	186044	186044	S	9606	                  Homo sapiens
+  2.81	126212	9467	K	4751	      Fungi
+  2.60	116745	7153	P	4890	        Ascomycota
+  2.44	109592	3795	C	4891	          Saccharomycetes
+  2.36	105797	6306	O	4892	            Saccharomycetales
+  1.94	86856	4391	F	766764	              Debaryomycetaceae
+  1.84	82465	3437	G	1535326	                Candida
+  1.76	79028	79028	S	5476	                  Candida albicans
+  0.28	12635	765	F	4893	              Saccharomycetaceae
+  0.26	11870	1170	G	4930	                Saccharomyces
+  0.24	10700	10700	S	4932	                  Saccharomyces cerevisiae
+  0.43	19462	0	D	2157	    Archaea
+  0.43	19462	1518	P	28890	      Euryarchaeota
+  0.40	17944	423	C	183925	        Methanobacteria
+  0.39	17521	901	O	2158	          Methanobacteriales
+  0.37	16620	1464	F	2159	            Methanobacteriaceae
+  0.34	15156	1125	G	2172	              Methanobrevibacter
+  0.31	14031	14031	S	2173	                Methanobrevibacter smithii
+  0.09	3894	0	D	10239	  Viruses
+  0.09	3894	366	C	2731619	    Caudoviricetes
+  0.08	3528	296	O	1978007	      Crassvirales
+  0.07	3232	3232	S	1211417	        Carjivirus communis
