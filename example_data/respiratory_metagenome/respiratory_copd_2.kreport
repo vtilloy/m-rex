@@ -1,0 +1,98 @@
+ 16.10	810158	810158	U	0	unclassified
+ 83.90	4222856	0	R	1	root
+ 83.45	4200252	0	R1	131567	  cellular organisms
+ 54.94	2765299	0	D	2759	    Eukaryota
+ 53.49	2692162	180222	K	33208	      Metazoa
+ 49.91	2511940	65713	P	7711	        Chordata
+ 48.60	2446227	155886	C	40674	          Mammalia
+ 45.51	2290341	195678	O	9443	            Primates
+ 41.62	2094663	83055	F	9604	              Hominidae
+ 39.97	2011608	88191	G	9605	                Homo
+ 38.22	1923417	1923417	S	9606	                  Homo sapiens
+  1.45	73137	1637	K	4751	      Fungi
+  1.42	71500	2332	P	4890	        Ascomycota
+  0.79	39612	2904	C	4891	          Saccharomycetes
+  0.73	36708	977	O	4892	            Saccharomycetales
+  0.71	35731	3315	F	766764	              Debaryomycetaceae
+  0.64	32416	3336	G	1535326	                Candida
+  0.58	29080	29080	S	5476	                  Candida albicans
+  0.59	29556	1842	C	147545	          Eurotiomycetes
+  0.55	27714	1102	O	5042	            Eurotiales
+  0.53	26612	2467	F	1131492	              Aspergillaceae
+  0.48	24145	2190	G	5052	                Aspergillus
+  0.44	21955	21955	S	746128	                  Aspergillus fumigatus
+ 28.51	1434953	0	D	2	    Bacteria
+ 17.45	878289	29417	P	1224	      Pseudomonadota
+ 16.59	834812	28018	C	1236	        Gammaproteobacteria
+ 11.53	580330	11867	O	72274	          Pseudomonadales
+  9.07	456374	44540	F	135621	            Pseudomonadaceae
+  8.18	411834	34812	G	286	              Pseudomonas
+  7.49	377022	377022	S	287	                Pseudomonas aeruginosa
+  2.23	112089	7240	F	468	            Moraxellaceae
+  2.08	104849	3625	G	475	              Moraxella
+  2.01	101224	101224	S	480	                Moraxella catarrhalis
+  2.78	139975	12725	O	135625	          Pasteurellales
+  2.53	127250	6591	F	712	            Pasteurellaceae
+  2.40	120659	6052	G	724	              Haemophilus
+  1.54	77609	77609	S	727	                Haemophilus influenzae
+  0.74	36998	36998	S	729	                Haemophilus parainfluenzae
+  0.94	47466	3843	O	135614	          Xanthomonadales
+  0.87	43623	3952	F	32033	            Xanthomonadaceae
+  0.79	39671	851	G	40323	              Stenotrophomonas
+  0.77	38820	38820	S	40324	                Stenotrophomonas maltophilia
+  0.78	39023	3145	O	91347	          Enterobacterales
+  0.71	35878	2154	F	543	            Enterobacteriaceae
+  0.67	33724	791	G	570	              Klebsiella
+  0.65	32933	32933	S	573	                Klebsiella pneumoniae
+  0.28	14060	812	C	28216	        Betaproteobacteria
+  0.26	13248	596	O	206351	          Neisseriales
+  0.25	12652	1267	F	481	            Neisseriaceae
+  0.23	11385	557	G	482	              Neisseria
+  0.22	10828	10828	S	28449	                Neisseria subflava
+  8.41	423368	20326	P	1239	      Bacillota
+  6.67	335548	6169	C	91061	        Bacilli
+  3.58	180357	3719	O	186826	          Lactobacillales
+  3.51	176638	6657	F	1300	            Streptococcaceae
+  3.38	169981	8911	G	1301	              Streptococcus
+  1.23	62045	62045	S	1313	                Streptococcus pneumoniae
+  1.03	52059	52059	S	28037	                Streptococcus mitis
+  0.49	24595	24595	S	1303	                Streptococcus oralis
+  0.44	22371	22371	S	1304	                Streptococcus salivarius
+  2.96	149022	4472	O	1385	          Bacillales
+  2.87	144550	14350	F	90964	            Staphylococcaceae
+  2.59	130200	5794	G	1279	              Staphylococcus
+  2.47	124406	124406	S	1280	                Staphylococcus aureus
+  1.34	67494	2778	C	909932	        Negativicutes
+  1.29	64716	4237	O	909929	          Selenomonadales
+  1.20	60479	5837	F	31977	            Veillonellaceae
+  1.09	54642	4458	G	29465	              Veillonella
+  1.00	50184	50184	S	29466	                Veillonella parvula
+  1.33	67036	5292	P	976	      Bacteroidota
+  1.23	61744	1940	C	200643	        Bacteroidia
+  1.19	59804	4375	O	171549	          Bacteroidales
+  1.10	55429	3310	F	171552	            Prevotellaceae
+  1.04	52119	4447	G	838	              Prevotella
+  0.95	47672	47672	S	28132	                Prevotella melaninogenica
+  0.93	46863	2352	P	201174	      Actinomycetota
+  0.88	44511	1216	C	1760	        Actinomycetes
+  0.44	22266	947	O	85006	          Micrococcales
+  0.42	21319	1399	F	1268	            Micrococcaceae
+  0.40	19920	1160	G	32207	              Rothia
+  0.37	18760	18760	S	43675	                Rothia mucilaginosa
+  0.42	21029	489	O	2037	          Actinomycetales
+  0.41	20540	1606	F	2049	            Actinomycetaceae
+  0.38	18934	1982	G	1654	              Actinomyces
+  0.34	16952	16952	S	544580	                Actinomyces oris
+  0.39	19397	690	P	32066	      Fusobacteriota
+  0.37	18707	1183	C	203490	        Fusobacteriia
+  0.35	17524	1522	O	203491	          Fusobacteriales
+  0.32	16002	1161	F	203492	            Fusobacteriaceae
+  0.29	14841	1048	G	848	              Fusobacterium
+  0.27	13793	13793	S	851	                Fusobacterium nucleatum
+  0.45	22604	0	D	10239	  Viruses
+  0.30	14941	830	F	12058	    Picornaviridae
+  0.28	14111	1286	G	12059	      Enterovirus
+  0.25	12825	12825	S	147711	        Rhinovirus A
+  0.15	7663	202	F	11244	    Pneumoviridae
+  0.15	7461	617	G	11245	      Orthopneumovirus
+  0.14	6844	6844	S	11250	        Human orthopneumovirus
