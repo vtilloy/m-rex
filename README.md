@@ -1,13 +1,9 @@
 # M-REX (Metagenome Report EXplorer)
-<img src="assets/logo_mrex.svg" width="120" align="left" alt="M-REX logo">
-
-
-
-
+<img src="assets/logo_mrex.svg" width="90" align="right" alt="M-REX logo">
 
 Interactive explorer for metagenome reports from **Kraken2** and **Bracken**.
 
----
+
 
 ## Quick Start
 ```bash
