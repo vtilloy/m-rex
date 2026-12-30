@@ -12,6 +12,14 @@ M-REX is an interactive explorer tool for metagenome reports from **Kraken2** an
 ---
 
 ## Quick Start
+
+* Online version:
+[M-REX app](https://metagenomereportexplorer.streamlit.app/)
+
+
+* Local version:
+
+
 ```bash
 git clone https://gitlab.com/vtilloy/m-rex.git
 cd m-rex
