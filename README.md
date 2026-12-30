@@ -1,7 +1,13 @@
-# M-REX (Metagenome Report EXplorer)
-<img src="assets/logo_mrex.svg" width="90" align="right" alt="M-REX logo">
+# Metagenome Report EXplorer (M-REX)
 
-Interactive explorer for metagenome reports from **Kraken2** and **Bracken**.
+![M-REX version](https://img.shields.io/badge/mrex%20version-1.0.0-blue)
+[![The GNU General Public License, Version 3.0](https://img.shields.io/badge/license-GPL3-yellow.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
+
+---
+
+## Introduction
+
+M-REX is an interactive explorer tool for metagenome reports from **Kraken2** and **Bracken**.
 
 ---
 
