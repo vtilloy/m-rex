@@ -1,6 +1,6 @@
 # Metagenome Report EXplorer (M-REX)
 
-<img src="assets/logo_mrex.svg" width="120" align="right" alt="M-REX logo">
+<img src="assets/logo_mrex.svg" width="75" align="right" alt="M-REX logo">
 
 ![M-REX version](https://img.shields.io/badge/mrex%20version-1.0.0-blue)
 [![The GNU General Public License, Version 3.0](https://img.shields.io/badge/license-GPL3-yellow.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
@@ -14,11 +14,11 @@ Drop in one or more reports and look at your samples:
 
 | Tab | What it shows |
 |---|---|
-| **Taxonomy** | Krona-style sunburst (or treemap) of one sample. Click to zoom. Choose the deepest rank, hide taxa below a % of reads, show or hide unclassified. |
-| **Top taxa** | Stacked bars of the top 5-30 taxa across all samples, with everything else grouped as "Other". |
-| **Diversity** | Reads, richness, Shannon, Simpson, inverse Simpson and Pielou evenness per sample, as a table and a bar chart. |
-| **Compare samples** | PCoA (Bray-Curtis or Jaccard) with the explained variance on each axis, and the full distance matrix as a heatmap. |
-| **Table** | Taxa x samples abundance table at the chosen rank (counts or %), downloadable as CSV. |
+| **Taxonomy** | Krona-style sunburst (or treemap) of one sample. Click to zoom. Choose the deepest rank, hide taxa below a % of reads, show or hide unclassified |
+| **Top taxa** | Stacked bars of the top 5-30 taxa across all samples, with everything else grouped as "Other" |
+| **Diversity** | Reads, richness, Shannon, Simpson, inverse Simpson and Pielou evenness per sample, as a table and a bar chart |
+| **Compare samples** | PCoA (Bray-Curtis or Jaccard) with the explained variance on each axis, and the full distance matrix as a heatmap |
+| **Table** | Taxa vs samples abundance table at the chosen rank (counts or %), downloadable as CSV |
 
 The rank used for the last four tabs (domain to species) is set in the sidebar.
 
