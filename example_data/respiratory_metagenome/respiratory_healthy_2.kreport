@@ -1,0 +1,78 @@
+ 14.99	578810	578810	U	0	unclassified
+ 85.01	3283349	0	R	1	root
+ 85.01	3283349	0	R1	131567	  cellular organisms
+ 46.57	1798615	0	D	2	    Bacteria
+ 23.10	892217	47084	P	1239	      Bacillota
+ 13.78	532294	45252	C	91061	        Bacilli
+ 12.54	484322	11232	O	186826	          Lactobacillales
+ 12.25	473090	32471	F	1300	            Streptococcaceae
+ 11.41	440619	39199	G	1301	              Streptococcus
+  4.83	186354	186354	S	28037	                Streptococcus mitis
+  3.35	129196	129196	S	1304	                Streptococcus salivarius
+  1.99	76759	76759	S	1303	                Streptococcus oralis
+  0.24	9111	9111	S	1313	                Streptococcus pneumoniae
+  0.07	2720	135	O	1385	          Bacillales
+  0.07	2585	204	F	90964	            Staphylococcaceae
+  0.06	2381	224	G	1279	              Staphylococcus
+  0.06	2157	2157	S	1280	                Staphylococcus aureus
+  8.10	312839	23108	C	909932	        Negativicutes
+  7.50	289731	24300	O	909929	          Selenomonadales
+  6.87	265431	14836	F	31977	            Veillonellaceae
+  6.49	250595	18716	G	29465	              Veillonella
+  6.00	231879	231879	S	29466	                Veillonella parvula
+  9.20	355327	7655	P	976	      Bacteroidota
+  9.00	347672	12468	C	200643	        Bacteroidia
+  8.68	335204	18683	O	171549	          Bacteroidales
+  8.20	316521	26211	F	171552	            Prevotellaceae
+  7.52	290310	21227	G	838	              Prevotella
+  6.97	269083	269083	S	28132	                Prevotella melaninogenica
+  6.27	242046	16671	P	201174	      Actinomycetota
+  5.84	225375	12738	C	1760	        Actinomycetes
+  3.83	148100	11025	O	85006	          Micrococcales
+  3.55	137075	10845	F	1268	            Micrococcaceae
+  3.27	126230	6957	G	32207	              Rothia
+  3.09	119273	119273	S	43675	                Rothia mucilaginosa
+  1.67	64537	1186	O	2037	          Actinomycetales
+  1.64	63351	6163	F	2049	            Actinomycetaceae
+  1.48	57188	3579	G	1654	              Actinomyces
+  1.39	53609	53609	S	544580	                Actinomyces oris
+  5.86	226466	8456	P	1224	      Pseudomonadota
+  3.16	122034	2212	C	28216	        Betaproteobacteria
+  3.10	119822	6732	O	206351	          Neisseriales
+  2.93	113090	9405	F	481	            Neisseriaceae
+  2.68	103685	8242	G	482	              Neisseria
+  2.47	95443	95443	S	28449	                Neisseria subflava
+  2.49	95976	3342	C	1236	        Gammaproteobacteria
+  2.30	88830	8380	O	135625	          Pasteurellales
+  2.08	80450	1530	F	712	            Pasteurellaceae
+  2.04	78920	7947	G	724	              Haemophilus
+  1.77	68268	68268	S	729	                Haemophilus parainfluenzae
+  0.07	2705	2705	S	727	                Haemophilus influenzae
+  0.10	3804	193	O	72274	          Pseudomonadales
+  0.05	2055	139	F	135621	            Pseudomonadaceae
+  0.05	1916	128	G	286	              Pseudomonas
+  0.05	1788	1788	S	287	                Pseudomonas aeruginosa
+  0.04	1556	83	F	468	            Moraxellaceae
+  0.04	1473	39	G	475	              Moraxella
+  0.04	1434	1434	S	480	                Moraxella catarrhalis
+  2.14	82559	5244	P	32066	      Fusobacteriota
+  2.00	77315	1722	C	203490	        Fusobacteriia
+  1.96	75593	6161	O	203491	          Fusobacteriales
+  1.80	69432	4920	F	203492	            Fusobacteriaceae
+  1.67	64512	6610	G	848	              Fusobacterium
+  1.50	57902	57902	S	851	                Fusobacterium nucleatum
+ 38.44	1484734	0	D	2759	    Eukaryota
+ 38.21	1475649	78501	K	33208	      Metazoa
+ 36.18	1397148	78056	P	7711	        Chordata
+ 34.15	1319092	90703	C	40674	          Mammalia
+ 31.81	1228389	89054	O	9443	            Primates
+ 29.50	1139335	21750	F	9604	              Hominidae
+ 28.94	1117585	37715	G	9605	                Homo
+ 27.96	1079870	1079870	S	9606	                  Homo sapiens
+  0.24	9085	676	K	4751	      Fungi
+  0.22	8409	540	P	4890	        Ascomycota
+  0.20	7869	569	C	4891	          Saccharomycetes
+  0.19	7300	657	O	4892	            Saccharomycetales
+  0.17	6643	520	F	766764	              Debaryomycetaceae
+  0.16	6123	459	G	1535326	                Candida
+  0.15	5664	5664	S	5476	                  Candida albicans
