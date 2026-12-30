@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# from https://gitlab.com/vtilloy/m-rex
-# Metagenome Report EXplorer (M-REX), displaying views from kraken2 or bracken results
+# from https://gitlab.com/vtilloy/cgv
+# Circular Genome Viewer, optimized for bacteria, using Streamlit and pyCirclize
 
 import base64
 import pathlib
@@ -14,29 +14,39 @@ ROOT = pathlib.Path(__file__).parent
 EXAMPLE_DIR = ROOT / "example_data"
 ASSETS = ROOT / "assets"
 INSTITUTION_LOGO = ASSETS / "logo_chu.gif"
-LOGO_HEIGHT = 72 
-st.set_page_config(page_title="M-REX · Metagenome Report EXplorer", page_icon=str(ASSETS / "logo_mrex.svg"), layout="wide")
+LOGO_HEIGHT = 64
+WEBSITE_URL = "https://gitlab.com/vtilloy/m-rex"
+st.set_page_config(page_title="M-REX · Metagenome Report EXplorer", page_icon=str(ASSETS / "logo.svg"), layout="wide")
 
 def _data_uri(path: pathlib.Path) -> str:
     mime = "image/svg+xml" if path.suffix == ".svg" else "image/png"
     return f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode()
 
-def header():
+def _version() -> str:
+    f = ROOT / "VERSION"
+    return f.read_text().strip() if f.exists() else "dev"
+
+def sidebar_header():
+    st.sidebar.markdown(
+        '<div style="line-height:1.1;margin-bottom:10px"><div style="font-size:1.9rem;font-weight:800">M-REX</div>'
+        '<div style="opacity:.7">Metagenome Report EXplorer</div></div>', unsafe_allow_html=True)
     imgs = "".join(
-        f'<img src="{_data_uri(p)}" style="height:{LOGO_HEIGHT}px;width:auto;max-width:200px;object-fit:contain">'
-        for p in (ASSETS / "logo_mrex.svg", INSTITUTION_LOGO) if p.exists())
-    st.markdown(
-        f'<div style="display:flex;align-items:center;gap:18px;margin-bottom:6px">{imgs}'
-        '<div style="line-height:1.15"><div style="font-size:2rem;font-weight:800">M-REX</div>'
-        '<div style="opacity:.7">Metagenome Report EXplorer</div></div></div>',
-        unsafe_allow_html=True)
+        f'<img src="{_data_uri(p)}" style="height:{LOGO_HEIGHT}px;width:auto;max-width:48%;object-fit:contain">'
+        for p in (ASSETS / "logo.svg", INSTITUTION_LOGO) if p.exists())
+    st.sidebar.markdown(f'<div style="display:flex;align-items:center;gap:16px;margin-bottom:6px">{imgs}</div>',
+                        unsafe_allow_html=True)
+
+def sidebar_footer():
+    st.sidebar.divider()
+    st.sidebar.caption(f"Metagenome Report EXplorer · v{_version()}")
+    st.sidebar.caption(f"[https://gitlab.com/vtilloy/m-rex]({WEBSITE_URL})")
 
 @st.cache_data
 def load(text: str) -> pd.DataFrame:
     return parse_report(text)
 
-# sidebar: data input
-header()
+# Sidebar: data input
+sidebar_header()
 if "raw" not in st.session_state:
     st.session_state.raw = {}
 
@@ -68,6 +78,7 @@ for e in errors:
     st.sidebar.error(e)
 
 if not samples:
+    sidebar_footer()
     st.markdown(
         "Upload one or more **Kraken2** or **Bracken** reports in the sidebar, "
         "or pick an **example dataset** and click **Load example** (gut or respiratory metagenome, each with a healthy and a disease-like group).\n\n"
@@ -84,7 +95,7 @@ rel = table / table.sum().replace(0, 1) * 100
 tab_tax, tab_bar, tab_div, tab_pcoa, tab_data = st.tabs(
     ["Taxonomy", "Top taxa", "Diversity", "Compare samples", "Table"])
 
-# taxonomy sunburst / treemap
+# Taxonomy sunburst / treemap
 with tab_tax:
     a, b, c, d = st.columns([2, 1, 1, 1])
     sample = a.selectbox("Sample", list(samples))
@@ -105,7 +116,7 @@ with tab_tax:
     st.plotly_chart(fig, width="stretch")
     st.caption("Click a segment to zoom in, click the centre to zoom out.")
 
-# top taxa
+# Top taxa
 with tab_bar:
     n = st.slider("Number of taxa", 5, 30, 12)
     top = rel.mean(axis=1).sort_values(ascending=False).index[:n]
@@ -119,7 +130,7 @@ with tab_bar:
     fig.update_layout(height=600, legend_traceorder="reversed")
     st.plotly_chart(fig, width="stretch")
 
-# diversity
+# Diversity
 with tab_div:
     div = pd.DataFrame({s: diversity(table[s]) for s in table.columns}).T
     st.dataframe(div.style.format({"Reads": "{:,.0f}", "Richness": "{:.0f}", "Shannon": "{:.3f}",
@@ -151,7 +162,7 @@ with tab_pcoa:
             right.plotly_chart(px.imshow(D.round(3), text_auto=True, color_continuous_scale="Teal",
                                          title="Distance matrix"), width="stretch")
 
-# data
+# Data
 with tab_data:
     show = st.radio("Values", ["Read counts", "Relative abundance (%)"], horizontal=True)
     out = table if show == "Read counts" else rel.round(4)
@@ -159,3 +170,5 @@ with tab_data:
     st.dataframe(out, width="stretch", height=500)
     st.download_button("Download CSV", out.to_csv().encode(),
                        f"abundance_{RANK_LABELS[rank].lower()}.csv", "text/csv")
+
+sidebar_footer()
