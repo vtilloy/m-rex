@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# from https://gitlab.com/vtilloy/cgv
-# Circular Genome Viewer, optimized for bacteria, using Streamlit and pyCirclize
+# from https://gitlab.com/vtilloy/m-rex
+# Metagenome Report EXplorer (M-REX), displaying views from kraken2 or bracken results
 
 import base64
 import pathlib
@@ -16,7 +16,7 @@ ASSETS = ROOT / "assets"
 INSTITUTION_LOGO = ASSETS / "logo_chu.gif"
 LOGO_HEIGHT = 64
 WEBSITE_URL = "https://gitlab.com/vtilloy/m-rex"
-st.set_page_config(page_title="M-REX · Metagenome Report EXplorer", page_icon=str(ASSETS / "logo.svg"), layout="wide")
+st.set_page_config(page_title="M-REX · Metagenome Report EXplorer", page_icon=str(ASSETS / "logo_mrex.svg"), layout="wide")
 
 def _data_uri(path: pathlib.Path) -> str:
     mime = "image/svg+xml" if path.suffix == ".svg" else "image/png"
@@ -32,7 +32,7 @@ def sidebar_header():
         '<div style="opacity:.7">Metagenome Report EXplorer</div></div>', unsafe_allow_html=True)
     imgs = "".join(
         f'<img src="{_data_uri(p)}" style="height:{LOGO_HEIGHT}px;width:auto;max-width:48%;object-fit:contain">'
-        for p in (ASSETS / "logo.svg", INSTITUTION_LOGO) if p.exists())
+        for p in (ASSETS / "logo_mrex.svg", INSTITUTION_LOGO) if p.exists())
     st.sidebar.markdown(f'<div style="display:flex;align-items:center;gap:16px;margin-bottom:6px">{imgs}</div>',
                         unsafe_allow_html=True)
 
