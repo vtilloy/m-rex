@@ -3,7 +3,7 @@
 
 Interactive explorer for metagenome reports from **Kraken2** and **Bracken**.
 
-
+---
 
 ## Quick Start
 ```bash
